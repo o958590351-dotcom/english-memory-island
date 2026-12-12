@@ -1,0 +1,27 @@
+{
+  "id": "EN-20261212-SAT",
+  "status": "pending_public_verification_not_published",
+  "page": "restaurant-20261212.html",
+  "source_engine": "lessons/rain.html",
+  "source_sha": "26569c60206312c43dbcc962d56c5251e76c2a84",
+  "commits": [
+    "e1b087ec1d7d8ef5792e5c47e6615c66f701da7a",
+    "48aa765441c4a2694eec47f798986f2f30f90382"
+  ],
+  "post_id": null,
+  "limitations": [
+    "Public fetch failed; do not publish until verified",
+    "Generated PNG not yet integrated into GitHub/OG",
+    "Audio links provided; embedded playback incomplete",
+    "No browser interaction QA",
+    "R07 R11 R12 records not located",
+    "No traffic or Meta task completion verified"
+  ],
+  "words": [
+    "reservation",
+    "server",
+    "refill",
+    "takeout",
+    "check"
+  ]
+}
