@@ -1,0 +1,21 @@
+{
+  "lesson": "EN-20261213-SUN",
+  "engine": "restaurant-20261212.html R1",
+  "source_commit": "77f29774e4c89e5a9fb14db960ff2126fe36aafe",
+  "deployment_commit": "9fe2e789ee593f59b1656cbc66248fd3620613e1",
+  "post_id": "1411841408688075_122108532429571510",
+  "published": true,
+  "qc": [
+    "HTTP200 course and JPEG",
+    "JPEG decoded 900x1200",
+    "OG JPEG reference verified",
+    "Node VM six-question score and wrong/streak/removal passed"
+  ],
+  "limitations": [
+    "No Android hardware test",
+    "Full per-word audio playback incomplete",
+    "No traffic measurements obtained",
+    "R07 R11 R12 source records not found"
+  ],
+  "suggestion": "20261213-EN-01：增加複習題隨機選項，減少位置記憶；免費、測試負擔小，需採用才執行"
+}
