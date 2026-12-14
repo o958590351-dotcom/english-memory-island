@@ -1,0 +1,32 @@
+{
+  "id": "EN-20261214-MON",
+  "theme": "DAY core word associations",
+  "words": [
+    "daylight",
+    "daytime",
+    "daybreak",
+    "weekday",
+    "birthday",
+    "daydream"
+  ],
+  "engine": "lessons/review-20261213.html",
+  "engine_blob": "147360aaf58cbe2e6eacde245f1953911bdb2f02",
+  "deployment_commit": "29b0789ae0877bc3999a45150c8f234334106618",
+  "post_id": "1411841408688075_122109570405571510",
+  "url": "https://www.facebook.com/122108532525571510/posts/122109570405571510",
+  "published": true,
+  "qa": [
+    "Node VM score 6/6 and wrong/streak/removal passed",
+    "Public course HTTP200",
+    "JPEG HTTP200 decoded900x1200 on retry",
+    "Facebook published True with matching image URL"
+  ],
+  "issue": "Initial cover request returned404 during deployment; publish was submitted before completed image check; follow-up confirmed live JPEG and FB preview, no duplicate submission",
+  "limitations": [
+    "No Android hardware test",
+    "Per-word embedded audio incomplete; individual dictionary links available",
+    "No traffic metrics or comments checked",
+    "R07 R11 R12 source records not found"
+  ],
+  "suggestion": "20261214-EN-01：增加DAY圖像配對題型，免費、測試時間增加，需採用才執行"
+}
