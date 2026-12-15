@@ -1,0 +1,32 @@
+{
+  "lesson": "EN-20261215-TUE",
+  "words": [
+    "airport",
+    "skateboard",
+    "snowman",
+    "sunglasses",
+    "toothpaste",
+    "bedroom"
+  ],
+  "review": [
+    "bedroom"
+  ],
+  "reused_engine": "review-20261213.html",
+  "preserved_approved_feature": "DAY image matching found in day-20261214.html SHA1815bcdd5ecc9ee9a6bd16f7306cfdc34bd0a288; no duplicate development or posting",
+  "commit": "d453e3c6c199b75f2d70cb1f7aa69c1b8946242d",
+  "post_id": "1411841408688075_122110114659571510",
+  "published": true,
+  "qc": [
+    "courseHTTP200",
+    "JPEGHTTP200 and decoded900x1350",
+    "Node VM six-question score, wrong/streak/removal passed"
+  ],
+  "repair": "Cover transient404; retried and verified before publication",
+  "limitations": [
+    "No Android hardware test",
+    "No full per-word embedded audio",
+    "No traffic, comment or Meta task data verified",
+    "R07 R11 R12 records not found"
+  ],
+  "suggestion": "20261215-EN-01：增加六字拆字拖放題，免費、需增加測試，採用後才執行"
+}
