@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "lesson": "commute-20261216",
+  "status": "source_deployed_interactive_QA_incomplete_not_published",
+  "post_id": null,
+  "words": [
+    "crosswalk",
+    "sidewalk",
+    "backpack",
+    "bus stop",
+    "timetable"
+  ],
+  "reused": [
+    "picture-engine-v2.js",
+    "progress-v1.js",
+    "picture-catalog-v1.js",
+    "review-all.html",
+    "natural-audio-v1.js",
+    "local-usage-v1.js"
+  ],
+  "commit": "768f8328e27174bbbe4ac4ba552df5993a78286e",
+  "limitations": [
+    "No browser interaction test performed",
+    "No verified PNG/JPEG Open Graph preview",
+    "No approved natural English audio files; dictionary fallback only",
+    "No global traffic data queried"
+  ],
+  "paid_actions": 0
+}
