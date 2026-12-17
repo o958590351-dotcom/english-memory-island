@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-17",
+  "lesson": "prefix-20261217",
+  "commit": "a9b78419a92c2c358c4b8ccc5689dd0e67040b97",
+  "words": [
+    "rewrite",
+    "reheat",
+    "repaint",
+    "recheck",
+    "reread"
+  ],
+  "modules": {
+    "picture-engine-v2.js": "63bf965d4445e3f22dfb62cd977e743b1125ee54",
+    "progress-v1.js": "6d214aea33de8cb9cdf9770dadc4a9f01f9ba769",
+    "picture-catalog-v1.js": "c230d6844a2aa81768fa55a8ab5864f19b807973",
+    "review-all.html": "e44a53f648acd7b17cae2bf7be49bb9f18fedfef",
+    "natural-audio-v1.js": "7952b11436a690038c91de6b2792723f133a3daa",
+    "local-usage-v1.js": "c581ada10bbb3496ac39ff1c9dae0490a4a830c5"
+  },
+  "qa": {
+    "logic": "DOM stub: four modes, two correct reviews cleared wrong item, six rounds and 21/22 accumulated accuracy",
+    "browser": "Chromium executable missing",
+    "cover": "1200×1500 PNG"
+  },
+  "workflow": [],
+  "status": "awaiting_public_verification",
+  "post_id": null,
+  "caption": "🏝️ 英文記憶島｜字首 re-：再做一次\nrewrite 重寫、reheat 重新加熱、repaint 重新上漆、recheck 重新檢查、reread 重讀。\n想說「出發前再確認一次地址」？Let's recheck the address before we leave.\n小挑戰：冷掉的湯想再加熱，該用 reheat 還是 repaint？\n答案：reheat，re-（再一次）＋ heat（加熱）。\n進入課程練習圖像配對、拼字與情境填空。"
+}
