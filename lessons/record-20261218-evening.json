@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "lesson": "actions-20261218",
+  "commit": "77310ac929902eaf5d91050bb8a810f9e7240b0b",
+  "moduleBlobs": {
+    "picture-engine-v2.js": "63bf965d4445e3f22dfb62cd977e743b1125ee54",
+    "progress-v1.js": "6d214aea33de8cb9cdf9770dadc4a9f01f9ba769",
+    "picture-catalog-v1.js": "20da66b10e1bcd7a9903804808a4593200a4d449",
+    "review-all.html": "e44a53f648acd7b17cae2bf7be49bb9f18fedfef",
+    "natural-audio-v1.js": "7952b11436a690038c91de6b2792723f133a3daa",
+    "local-usage-v1.js": "c581ada10bbb3496ac39ff1c9dae0490a4a830c5"
+  },
+  "qa": "PASS: four modes, wrong streak, six completions, 21/22; DOM stub.",
+  "publicQA": "pending",
+  "status": "pending_publication",
+  "post_id": null,
+  "audio": "dictionary links only",
+  "words": [
+    "unlock",
+    "untie",
+    "unzip",
+    "unpack",
+    "unfold"
+  ]
+}
