@@ -11,8 +11,14 @@
     "local-usage-v1.js": "c581ada10bbb3496ac39ff1c9dae0490a4a830c5"
   },
   "qa": "PASS: four modes, wrong streak, six completions, 21/22; DOM stub.",
-  "publicQA": "pending",
-  "status": "pending_publication",
+  "publicQA": {
+    "tries": 3,
+    "course": 404,
+    "cover": 404,
+    "atlas": 200,
+    "newEntryVisible": false
+  },
+  "status": "not_published_public_links_unverified",
   "post_id": null,
   "audio": "dictionary links only",
   "words": [
@@ -21,5 +27,8 @@
     "unzip",
     "unpack",
     "unfold"
-  ]
+  ],
+  "workflow": [],
+  "traffic": "not retrieved",
+  "draft": "🏝️ 英文記憶島｜回到家：五個 un- 動作。unlock 解鎖、untie 解開繩結、unzip 拉開拉鍊、unpack 取出打包物品、unfold 展開。小挑戰：展開地圖是 unfold 還是 untie？答案是 unfold，fold 是摺起。到課程練配對、拼字和填空。"
 }
