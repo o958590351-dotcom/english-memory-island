@@ -12,8 +12,26 @@
   },
   "qa": "PASS four modes and 2-review removal; 6 completions, 21/22. DOM stub.",
   "draft": "📚 英文記憶島｜書店裡怎麼問？\nDo you have this in paperback? 這本有平裝版嗎？\n換成 hardcover，就能問有沒有精裝版。\n今天練五個書店用字：bookstore、paperback、hardcover、bookshelf、bookmark。\n小挑戰：想標記讀到哪一頁，要用 bookshelf 還是 bookmark？到教材看答案，再玩配對、拼字和填空。",
-  "publicQA": "pending",
-  "status": "pending_publication",
-  "post_id": null,
-  "audio": "dictionary only"
+  "publicQA": {
+    "course": 200,
+    "cover": 200,
+    "atlas": 200,
+    "ogImage": true
+  },
+  "status": "published_verified",
+  "post_id": "1411841408688075_122111953689571510",
+  "audio": "dictionary only",
+  "facebook": {
+    "id": "1411841408688075_122111953689571510",
+    "url": "https://www.facebook.com/122108532525571510/posts/122111953689571510",
+    "published": "True",
+    "caption": true,
+    "image": true
+  },
+  "measuredTraffic": {
+    "period": "2026-12-13 to 2026-12-19 prior to publication",
+    "rowCount": 5,
+    "linkClicks": 1,
+    "followers": 0
+  }
 }
