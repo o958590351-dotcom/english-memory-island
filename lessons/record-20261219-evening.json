@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-19",
+  "course": "bookshop-20261219",
+  "commit": "8496261d93330c80a576c6f849571cb71cdbdc9a",
+  "modules": {
+    "picture-engine-v2.js": "63bf965d4445e3f22dfb62cd977e743b1125ee54",
+    "progress-v1.js": "6d214aea33de8cb9cdf9770dadc4a9f01f9ba769",
+    "picture-catalog-v1.js": "b8d6380e9c36d9c92a3bb8a82975c67632cbf7bb",
+    "review-all.html": "e44a53f648acd7b17cae2bf7be49bb9f18fedfef",
+    "natural-audio-v1.js": "7952b11436a690038c91de6b2792723f133a3daa",
+    "local-usage-v1.js": "c581ada10bbb3496ac39ff1c9dae0490a4a830c5"
+  },
+  "qa": "PASS four modes and 2-review removal; 6 completions, 21/22. DOM stub.",
+  "draft": "📚 英文記憶島｜書店裡怎麼問？\nDo you have this in paperback? 這本有平裝版嗎？\n換成 hardcover，就能問有沒有精裝版。\n今天練五個書店用字：bookstore、paperback、hardcover、bookshelf、bookmark。\n小挑戰：想標記讀到哪一頁，要用 bookshelf 還是 bookmark？到教材看答案，再玩配對、拼字和填空。",
+  "publicQA": "pending",
+  "status": "pending_publication",
+  "post_id": null,
+  "audio": "dictionary only"
+}
