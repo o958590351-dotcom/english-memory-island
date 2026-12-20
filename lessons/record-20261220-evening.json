@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "course": "weekreview-20261220",
+  "commit": "a47f470ba572d021b2eb9de2ef75887326d3b404",
+  "modules": {
+    "picture-engine-v2.js": "63bf965d4445e3f22dfb62cd977e743b1125ee54",
+    "progress-v1.js": "6d214aea33de8cb9cdf9770dadc4a9f01f9ba769",
+    "picture-catalog-v1.js": "11915c752f7c622d3450ad7de4493dda73bb1abd",
+    "review-all.html": "e44a53f648acd7b17cae2bf7be49bb9f18fedfef",
+    "natural-audio-v1.js": "7952b11436a690038c91de6b2792723f133a3daa",
+    "local-usage-v1.js": "c581ada10bbb3496ac39ff1c9dae0490a4a830c5"
+  },
+  "qa": "PASS four modes, streak removal, 6 completions, 21/22. DOM stub.",
+  "draft": "🏝️ 英文記憶島｜週日複習：從出門到回家\n五個舊詞，換新場景練習：weekday 平日、crosswalk 行人穿越道、recheck 重新確認、paperback 平裝書、unpack 取出打包的物品。\n出門前再確認營業時間，可以說：I’ll recheck the store hours.\n小挑戰：在書店想問平裝版，該用 paperback 還是 hardcover？到教材看解析，再練配對、拼字與填空。",
+  "status": "awaiting_public_check",
+  "post_id": null,
+  "audio": "dictionary only",
+  "words": [
+    "weekday",
+    "crosswalk",
+    "recheck",
+    "paperback",
+    "unpack"
+  ]
+}
