@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-21",
+  "slot": "19:00 Asia/Taipei",
+  "id": "EN-20261221-MON",
+  "account": "1411841408688075",
+  "publish": "not_sent",
+  "base_commit": "638ac27c672d952ea0c5ea5ec44bd6fec12fb105",
+  "modules": {
+    "lessons/picture-engine-v2.js": "63bf965d4445e3f22dfb62cd977e743b1125ee54",
+    "lessons/progress-v1.js": "6d214aea33de8cb9cdf9770dadc4a9f01f9ba769",
+    "lessons/picture-catalog-v1.js": "de87fb090591ad1b6fd28ec2e8be3ada7d515ea6",
+    "lessons/review-all.html": "e44a53f648acd7b17cae2bf7be49bb9f18fedfef",
+    "lessons/natural-audio-v1.js": "7952b11436a690038c91de6b2792723f133a3daa",
+    "lessons/local-usage-v1.js": "c581ada10bbb3496ac39ff1c9dae0490a4a830c5",
+    "lessons/index.html": "1d6d6941552d0e9008885aad2332e13af1dd6169"
+  },
+  "qa": "Node VM DOM stub: four modes, score, two-hit review, seven-day and 21/22 accuracy",
+  "audio": "dictionary only",
+  "caption": "英文記憶島｜每日 5 分鐘學英文\n週一核心詞 HOME：從故鄉、自製麵包到回家寫功課\n\nhometown /ˈhoʊmˌtaʊn/ 故鄉\nhome（家）＋town（城鎮），指自己出身或長大的地方。\nMy hometown is near the coast. 我的故鄉靠海。\n\nhomemade /ˌhoʊmˈmeɪd/ 自製的\nhome（家）＋made（make 的過去分詞，製作的），形容在家或自己製作的東西。\nWe brought homemade bread to the picnic. 我們帶自製麵包去野餐。\n\nhomework /ˈhoʊmˌwɝk/ 家庭作業\nhome（家）＋work（工作），指老師布置的課外作業。一般用不可數名詞。\nI finished my homework before dinner. 我在晚餐前寫完功課。\n\nhomecoming /ˈhoʊmˌkʌmɪŋ/ 返鄉或返校活動\nhome（家）＋coming（到來），可指回到家鄉。美國學校也用來指歡迎校友返校的活動。\nMy sister came back for her high school’s homecoming. 我姊姊回高中參加返校活動。\n\nhomegrown /ˈhoʊmˌɡroʊn/ 自家種的\nhome（家）＋grown（grow 的過去分詞，種出來的），用來形容自己種的蔬果，也可引申為本地培育的。\nThese homegrown tomatoes are perfect for soup. 這些自家種的番茄很適合煮湯。\n\n生活應用\nWe baked homemade bread with homegrown herbs. 我們用自家種的香草烤了自製麵包。\n\n三題小測驗（點連結進入可操作的遊戲）\n1. 自己烤的麵包？ A. homemade　B. homegrown\n2. 家庭作業？ A. homecoming　B. homework\n3. 校友返校活動？ A. hometown　B. homecoming\n\n答案\n1. A 麵包是自己做的。 2. B homework 是課外作業。 3. B homecoming 可指返校活動。"
+}
