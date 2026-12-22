@@ -1,0 +1,16 @@
+{
+  "id": "EN-20261222-TUE",
+  "commit": "cc291bd4193017ee335cf8fc573c40944ccb7a18",
+  "qa": true,
+  "modules": {
+    "picture-engine-v2.js": "63bf965d4445e3f22dfb62cd977e743b1125ee54",
+    "progress-v1.js": "6d214aea33de8cb9cdf9770dadc4a9f01f9ba769",
+    "picture-catalog-v1.js": "fa97f9ad2ebe897c5ed5cfc60cc4b2e474146a3f",
+    "review-all.html": "e44a53f648acd7b17cae2bf7be49bb9f18fedfef",
+    "natural-audio-v1.js": "7952b11436a690038c91de6b2792723f133a3daa",
+    "local-usage-v1.js": "c581ada10bbb3496ac39ff1c9dae0490a4a830c5"
+  },
+  "audio": "dictionary",
+  "publication": "not attempted",
+  "caption": "英文記憶島｜週二長詞拆解｜廚房五詞\n\ndishwasher /ˈdɪʃˌwɑʃɚ/ 洗碗機\ndish（餐具）＋ washer（清洗的機器）\nPut the plates in the dishwasher. 把盤子放進洗碗機。\n\ncountertop /ˈkaʊntɚˌtɑp/ 流理臺檯面\ncounter（工作檯）＋ top（頂面）\nWipe the countertop after cutting the fruit. 切完水果後，把流理臺檯面擦乾淨。\n\ncookware /ˈkʊkˌwɛr/ 烹煮用的鍋具\ncook（烹煮）＋ ware（某類器具）\nWe keep our cookware in the drawer under the stove. 我們把鍋具收在爐子下方的抽屜。\n\ndishcloth /ˈdɪʃˌklɔθ/ 洗碗布\ndish（餐具）＋ cloth（布）\nUse a clean dishcloth to wash the mugs. 用乾淨的洗碗布清洗馬克杯。\n\novenproof /ˈʌvənˌpruf/ 可放進烤箱的\noven（烤箱）＋ -proof（可承受某種條件）\nUse an ovenproof dish for the baked pasta. 用可以進烤箱的烤盤來做焗烤義大利麵。\n\n生活應用\nPlease wipe the countertop with a clean dishcloth. 請用乾淨的洗碗布擦拭檯面。\n\n小測驗\n1. 洗馬克杯會用 dishcloth 還是 countertop？\n2. 找能進烤箱的盤子，標示要看 ovenproof 還是 dishwasher？\n3. 鍋具的總稱是 cookware 還是 dishcloth？\n\n答案\n1. dishcloth，指洗碗用的布。\n2. ovenproof，表示可承受烤箱的使用條件。\n3. cookware，指烹煮用的一類器具。"
+}
